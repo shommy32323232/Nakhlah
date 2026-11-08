@@ -1,0 +1,15 @@
+# model weights and exports (too large for GitHub; kept in Google Drive)
+*.pt
+*.onnx
+*.engine
+# flight results, videos and datasets
+nakhlah_flights/
+nakhlah_videos/
+nakhlah_results/
+*.mp4
+*.zip
+datasets/
+# Python
+__pycache__/
+env/
+.ipynb_checkpoints/
