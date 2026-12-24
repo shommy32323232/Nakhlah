@@ -1,5 +1,7 @@
 # Nakhlah – AI-Powered Drone for Date Palm Health Monitoring
 
+**Best Senior Project, CCIS Expo.**
+
 Senior project (CS499 / SE499), Prince Sultan University, 2026.
 Team: Fatoon Aljunobi, Latifah Bin Showaish, Lubna Alnajran, Rama Hassan, Shiyam Alhudaithy.
 Supervisor: Dr. Fatimah Alshannaq.
